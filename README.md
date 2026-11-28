@@ -1,37 +1,46 @@
 # AIGO Azure
 
-This repository is the project home for the Azure-native AIGO registry and oversight platform. It currently contains the requirements and developer handoff; an application has not been implemented in this repository.
+AIGO's Azure-native AI registry and oversight application. **Dataverse is the selected authoritative governance store.** The first registry/import workflow is runnable locally; the complete specification remains the delivery target.
 
-Start with the [functional-specification package](docs/aigo/core-spec/README.md), the [detailed specification](docs/aigo/core-spec/FUNCTIONAL_SPEC.md), or the [complete document index](docs/README.md).
+## Run the local demonstration
 
-## Intended product
-
-One authoritative, editable registry connects AI use cases/systems, reusable AI tools and shared AI services through permanent AI IDs. SharePoint supplies an initial CSV; registry maintenance then happens in the application. Typed configurable columns and visual CSV mapping support the organization’s existing data.
-
-API collectors retrieve deployment, identity/access, operational, delivery and financial evidence. Authorized users inspect the same data through portfolio/detail views, reporting, read-only MCP and cited chat. The complete scope covers all eight RFP oversight outcomes: portfolio, accountability, technical traceability, access provenance, audit history, operational evidence, actual costs/forecasts, and discovery/reconciliation. No Jira dependency is required.
-
-The RFP proposes Microsoft Azure/Power Platform and Dataverse. The current specification preserves that baseline and identifies an explicit architecture decision for a PostgreSQL alternative and custom portal. Selective VerifyWise reuse remains a reviewed option, subject to capability, architecture and licence requirements; this repository does not include the VerifyWise application code.
-
-## Included documents
-
-- Original Word RFP, copied unchanged.
-- Current specification: 286 numbered requirements, 62 formal RFP trace items and 12 conversation requirements.
-- 61 implementation acceptance scenario designs.
-- Target OpenAPI, logical data model and eleven read-only MCP tool contracts.
-- Editable fictional portfolio/detail, CSV/mapping, allocation and forecast examples.
-- Dependency-free documentation generators and mechanical validation.
-- Earlier visual concepts, proposals and prototype documentation, clearly separated as history.
-
-## Check the current handoff
-
-With Python 3.10+ and its standard library, run from the repository root:
+Requires Node.js 24.9+ and npm.
 
 ```sh
-python3 docs/aigo/core-spec/validate_spec.py
+npm ci
+npm run dev
 ```
 
-See the package README before regenerating files; regeneration replaces illustrative fixture edits. Mechanical checks validate the handoff’s internal consistency and examples. They do not certify an application, live providers, permissions, financial accuracy or production readiness.
+Open [http://127.0.0.1:3100](http://127.0.0.1:3100). The default mode is a clearly labelled, loopback-only demonstration with four fictional portfolio entries. Edits persist under ignored `.local/`. No tenant, external provider or real model is connected. Stop with Control+C.
 
-## Project continuity
+Try record editing or **Add entry**, maintain typed **Columns**, import the example CSV through mapping/preview/commit, and inspect **Audit history**. Switch to **Demo auditor** to verify that reads remain available while maintenance actions are denied server-side. Archived custom columns retain their data. Imported owner labels remain unresolved until Entra directory integration is implemented.
 
-Use [kr1szto/aigo_azure](https://github.com/kr1szto/aigo_azure) for subsequent project work. The earlier [aigo_verify repository](https://github.com/kr1szto/aigo_verify) remains a historical implementation/reuse reference. No dependencies, credentials, runtime databases or installation packages were migrated. Source documents and archived reports retain their provenance; previous test reports are not fresh validation of this repository.
+## Selected architecture and live setup
+
+A custom TypeScript/React portal and Node API use Dataverse for maintained registry/governance information. External providers retain authority over source observations. The local file store is for demonstration only and is never a live failover.
+
+Read [ADR-001](docs/decisions/ADR-001-dataverse.md), [Dataverse setup](docs/DATAVERSE_SETUP.md) and [implementation status](docs/IMPLEMENTATION_STATUS.md). No development environment is available yet. The repository includes a schema dry run and Dataverse adapter; actual tenant/schema/identity behavior is unqualified. Live CSV publication remains disabled until the durable import worker is implemented.
+
+```sh
+npm run dataverse:plan
+```
+
+This prints a plan and performs no remote requests. The setup guide describes the separately invoked schema application command and required identities/roles. Runtime settings are documented in `.env.example`; credentials must stay outside Git.
+
+## Check and build
+
+```sh
+npm test
+npm run build
+npm run check:spec
+```
+
+`npm run build` type-checks the source and builds browser/server output. `npm start` serves that output; in demo mode it remains loopback-only. Runtime dependencies are locked in `package-lock.json`. There is no automatic deployment or registration with another hosting provider.
+
+## Requirements and project continuity
+
+Start with the [document index](docs/README.md) or [complete functional specification](docs/aigo/core-spec/FUNCTIONAL_SPEC.md). It defines all eight outcomes: portfolio, accountability, technical traceability, access provenance, audit history, operations, actual costs/forecasts, and discovery/reconciliation. Configurable columns, initial CSV import and read-only MCP/chat remain part of the complete scope. SharePoint is initial input only. There is no Jira dependency.
+
+The package contains 286 target requirements, traceability to 62 formal RFP items plus 12 conversation requirements, 61 acceptance scenario designs, API/MCP contracts, logical data definitions, editable examples and the unchanged original Word RFP. These target contracts are not a list of implemented routes. Current local tests are separate from the full acceptance designs and cannot certify production readiness.
+
+Use [kr1szto/aigo_azure](https://github.com/kr1szto/aigo_azure) for this project. [aigo_verify](https://github.com/kr1szto/aigo_verify) is a historical reuse reference; its application code has not been copied. Historical documents and recorded prototype test reports remain clearly labelled in `docs/history`.

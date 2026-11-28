@@ -19,7 +19,7 @@ The later conversation adds a one-time SharePoint CSV initialization, authoritat
 
 **BAS-003** The application becomes the authoritative registry after the initial CSV import. SharePoint is not a continuous registry master. External source systems remain authoritative for their own technical observations, charges and source decisions.
 
-**BAS-004** The RFP proposes Dataverse and Power Platform and assigns final service selection to Architecture. Dataverse is the baseline governance-store proposal. A custom portal supplies the agreed grid/import experience. PostgreSQL as the authoritative governance store is an explicit alternative requiring decision D-01, not a silently substituted baseline. No two stores may accept competing edits to the same governance information.
+**BAS-004** Microsoft Dataverse is the selected authoritative governance store, confirmed by the product owner on 28 November 2026. A custom portal supplies the agreed configurable grid/import experience. No PostgreSQL governance-store alternative or competing editable master is being implemented. Architecture confirms Dataverse environment, solution/ALM, identities, privileges and publication qualification under D-01.
 
 **BAS-005** MUST/shall indicates a delivery obligation. Proposed defaults are engineering assumptions, not claims that the product owner approved specific numbers. An unresolved decision names its default, decision owner and release gate in section 30. Architecture choices may change storage or deployment, but cannot remove required functional outcomes.
 
@@ -82,9 +82,9 @@ An organization is an Entra tenant deployment containing one logical workspace b
 
 **DAT-006** Every published report/query references a consistent registry publication and the exact source/financial/scenario versions used. A report may combine sources of different ages only when each age/coverage is visible. Do not imply a cross-provider atomic timestamp that was not obtained.
 
-**DAT-007** Governance and observation storage adapters must implement the same logical contracts. Dataverse does not imply duplicate manual data entry; PostgreSQL does not imply a different product. Native provider IDs and immutable application IDs are preserved during migration between qualified adapters.
+**DAT-007** Governance and observation storage adapters must implement the same logical contracts. Dataverse remains the selected governance authority; local demonstration storage is labelled and cannot substitute for it. Native provider IDs and immutable application IDs are preserved during migration between qualified adapters.
 
-**DAT-008** Schema changes and bulk imports require atomic logical publication. A PostgreSQL adapter may use an ACID transaction. A Dataverse adapter may stage immutable record/field versions under a publication ID, validate the complete manifest, and atomically commit the publication marker with a compare-and-swap of the workspace registry revision. Queries expose only committed publications. Failed staging leaves the active registry unchanged. Every ordinary edit also advances that registry revision; an import cannot publish over intervening edits. Never implement an apparently atomic import as individually visible batches. Adapter qualification must prove crash recovery and concurrent-edit behaviour.
+**DAT-008** Schema changes and bulk imports require atomic logical publication. The Dataverse adapter may stage immutable record/field versions under a publication ID, validate the complete manifest, and atomically commit the publication marker with a compare-and-swap of the workspace registry revision. Queries expose only committed publications. Failed staging leaves the active registry unchanged. Every ordinary edit also advances that registry revision; an import cannot publish over intervening edits. Never implement an apparently atomic import as individually visible batches. Adapter qualification must prove crash recovery and concurrent-edit behaviour.
 
 ## 4 Canonical entities and field conventions
 
@@ -644,7 +644,7 @@ The machine-readable dictionary is `data-dictionary.json`. It defines storage-in
 
 **OPSX-001** Supply one product codebase with clear API/query, governance, collection, calculation and presentation boundaries. A web process and background worker may deploy separately from the same codebase. Do not require the full VerifyWise evaluation/gateway/platform estate merely to serve registry queries.
 
-**OPSX-002** Baseline deployment proposal: Entra authentication; Azure-hosted portal/API; managed-identity collection workers; Dataverse governance adapter; an approved observation/financial read store; encrypted artifact/archive storage; secrets service; monitoring. Architecture confirms physical service/region choices and the PostgreSQL governance alternative in D-01. Define which store is authoritative for each data class.
+**OPSX-002** Baseline deployment proposal: Entra authentication; Azure-hosted portal/API; managed-identity collection workers; Dataverse governance adapter; an approved observation/financial read store; encrypted artifact/archive storage; secrets service; monitoring. Architecture confirms physical service/region choices and Dataverse solution/ALM qualification in D-01. Define which store is authoritative for each data class.
 
 **OPSX-003** Durable collection can use a qualified database job/lease adapter or an approved managed queue. The earlier “remove Redis” proposal is not permission to replace durable work with an in-memory timer. Native VerifyWise/BullMQ may be retained only if the chosen deployment justifies that dependency and passes the same contracts.
 
@@ -701,7 +701,7 @@ These choices do not remove required scope. The named owner must approve an expl
 
 | ID | Decision | Baseline / recommended handling | Owner and gate |
 | --- | --- | --- | --- |
-| D-01 | Governance store and portal | Dataverse baseline; custom configurable portal; PostgreSQL alternative requires approval. Exactly one governance writer/master. Prove atomic publication, field schema, permissions, import scale and licence/capacity costs. | Architecture + product owner; before persistence implementation is committed as the production design |
+| D-01 | Governance store and portal | **Store selected: Dataverse**, confirmed by product owner 28 November 2026. Custom configurable portal. PostgreSQL alternative closed. Environment, solution/ALM, roles, atomic publication, scale and licence/capacity qualification remain pending. | Product-owner store decision recorded; Architecture qualifies the Dataverse implementation before live acceptance |
 | D-02 | Estate size, schedules, retention, availability and recovery | Section 29 defaults for estimation, adjusted to approved scope/risk/operations requirements | Product, Operations, Security/Privacy; before contractual capacity/production acceptance |
 | D-03 | Tenant/region/network and optional sources/reporting | Azure/Entra/DevOps baseline, no Jira dependency; approved source scopes, private routes and Power BI role model | Architecture + Security; before live connection provisioning |
 | D-04 | Effective-access coverage | Per-resource supported control/data-plane, group expansion, PIM and app-access matrix; explicit unavailable/partial fallbacks | IAM + Security + technical owners; before the product claims access completeness |

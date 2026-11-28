@@ -335,5 +335,6 @@
       "role": "Historical prototype documentation; referenced application code is not included",
       "destinationSha256": "0f14d2b852dac9df7585193d2ba85ed82c737ec671a3e9a87394e3c1d6aabc7d"
     }
-  ]
+  ],
+  "checksumScope": "Initial document migration at commit 3cb23e7; these checksums do not track subsequent project edits."
 }

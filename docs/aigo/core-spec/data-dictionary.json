@@ -11,7 +11,7 @@
     "customFields": "FieldDefinition IDs and option IDs immutable; validate CustomValue against the active field schema",
     "publication": "Expose only committed logical publications; see DAT-008",
     "authorities": {
-      "governance": "Dataverse baseline or approved PostgreSQL alternative, one writer/master",
+      "governance": "Microsoft Dataverse, selected by product owner on 2026-11-28; one writer/master",
       "observations": "Provider snapshots in approved observation store",
       "financialFacts": "Versioned source billing dataset; allocations and scenarios separately versioned"
     }

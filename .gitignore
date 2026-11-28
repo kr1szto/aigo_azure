@@ -6,3 +6,6 @@ __pycache__/
 !.env.example
 .local/
 node_modules/
+dist/
+dist-server/
+coverage/

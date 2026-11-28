@@ -28,16 +28,16 @@ Start with [FUNCTIONAL_SPEC.md](FUNCTIONAL_SPEC.md). It contains 286 numbered re
 - The interface supports typed configurable columns, inline maintenance and a visual CSV mapping/preview/commit workflow.
 - APIs collect external evidence; read-only MCP and the configured chat query the same scoped services.
 - All eight RFP outcomes remain in scope, including access review, discovery, actual costs, budgets, forecasts and audit export. There is no Jira dependency.
-- Dataverse is the RFP governance-store baseline. A custom portal supports the requested grid/import behavior. PostgreSQL is an alternative requiring an explicit architecture decision. Exactly one store is the governance authority.
+- Dataverse is the selected authoritative governance store, confirmed by the product owner on 28 November 2026. A custom portal supports the requested grid/import behavior. The PostgreSQL alternative is closed.
 - VerifyWise is a selective reuse candidate. Section 27 defines keep/adapt/replace criteria and licence review; the full upstream service estate is not an automatic target dependency.
 
 The earlier Core proposal's reduced operational scope and PostgreSQL-only assumption are superseded where they conflict with this package. Existing implementation documentation continues to describe the inherited application, not this target.
 
 ## Use as a developer handoff
 
-Read the functional document before using individual schemas. Settle D-01 before production persistence design and qualify source capabilities before claiming complete access or financial coverage. Translate the scenario designs into implementation tests with exact requirement/assertion links; topic-level traceability in this package does not prove full executable coverage. Proposed numeric defaults require the approvals named in D-02.
+Read the functional document before using individual schemas. Qualify the Dataverse implementation under D-01 before live acceptance and qualify source capabilities before claiming complete access or financial coverage. Translate the scenario designs into implementation tests with exact requirement/assertion links; topic-level traceability in this package does not prove full executable coverage. Proposed numeric defaults require the approvals named in D-02.
 
-`openapi.json` is a target interface, not a list of working routes. Permission strings are granular capabilities mapped to the role bundles in section 2; record/field/workspace policy always applies in addition. Money and high-precision quantities use decimal strings. The dictionary is logical: physical Dataverse/PostgreSQL names and indexes are architecture deliverables.
+`openapi.json` is a target interface, not a list of working routes. Permission strings are granular capabilities mapped to the role bundles in section 2; record/field/workspace policy always applies in addition. Money and high-precision quantities use decimal strings. The dictionary is logical: physical Dataverse names and indexes are architecture deliverables.
 
 `mcp-tools.json` is a handoff bundle. Each `inputSchema` and `outputSchema` is independently resolvable with its own `$defs`; publish only the selected protocol's permitted tool fields in `tools/list`. `x-*` fields describe the REST adapter, authorization and any serialization needed, not extra model-controlled permissions. The bundle is not an MCP server or a ready-made client configuration.
 

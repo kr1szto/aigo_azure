@@ -32,7 +32,7 @@
       "id": "BAS-004",
       "section": "1 Purpose and authority",
       "line": 22,
-      "requirement": "The RFP proposes Dataverse and Power Platform and assigns final service selection to Architecture. Dataverse is the baseline governance-store proposal. A custom portal supplies the agreed grid/import experience. PostgreSQL as the authoritative governance store is an explicit alternative requiring decision D-01, not a silently substituted baseline. No two stores may accept competing edits to the same governance information.",
+      "requirement": "Microsoft Dataverse is the selected authoritative governance store, confirmed by the product owner on 28 November 2026. A custom portal supplies the agreed configurable grid/import experience. No PostgreSQL governance-store alternative or competing editable master is being implemented. Architecture confirms Dataverse environment, solution/ALM, identities, privileges and publication qualification under D-01.",
       "relatedScenarioIds": [
         "AS-053"
       ]
@@ -273,7 +273,7 @@
       "id": "DAT-007",
       "section": "3 Information ownership and consistency",
       "line": 85,
-      "requirement": "Governance and observation storage adapters must implement the same logical contracts. Dataverse does not imply duplicate manual data entry; PostgreSQL does not imply a different product. Native provider IDs and immutable application IDs are preserved during migration between qualified adapters.",
+      "requirement": "Governance and observation storage adapters must implement the same logical contracts. Dataverse remains the selected governance authority; local demonstration storage is labelled and cannot substitute for it. Native provider IDs and immutable application IDs are preserved during migration between qualified adapters.",
       "relatedScenarioIds": [
         "AS-008",
         "AS-009",
@@ -290,7 +290,7 @@
       "id": "DAT-008",
       "section": "3 Information ownership and consistency",
       "line": 87,
-      "requirement": "Schema changes and bulk imports require atomic logical publication. A PostgreSQL adapter may use an ACID transaction. A Dataverse adapter may stage immutable record/field versions under a publication ID, validate the complete manifest, and atomically commit the publication marker with a compare-and-swap of the workspace registry revision. Queries expose only committed publications. Failed staging leaves the active registry unchanged. Every ordinary edit also advances that registry revision; an import cannot publish over intervening edits. Never implement an apparently atomic import as individually visible batches. Adapter qualification must prove crash recovery and concurrent-edit behaviour.",
+      "requirement": "Schema changes and bulk imports require atomic logical publication. The Dataverse adapter may stage immutable record/field versions under a publication ID, validate the complete manifest, and atomically commit the publication marker with a compare-and-swap of the workspace registry revision. Queries expose only committed publications. Failed staging leaves the active registry unchanged. Every ordinary edit also advances that registry revision; an import cannot publish over intervening edits. Never implement an apparently atomic import as individually visible batches. Adapter qualification must prove crash recovery and concurrent-edit behaviour.",
       "relatedScenarioIds": [
         "AS-008",
         "AS-009",
@@ -3614,7 +3614,7 @@
       "id": "OPSX-002",
       "section": "28 Deployment operations and engineering handoff",
       "line": 647,
-      "requirement": "Baseline deployment proposal: Entra authentication; Azure-hosted portal/API; managed-identity collection workers; Dataverse governance adapter; an approved observation/financial read store; encrypted artifact/archive storage; secrets service; monitoring. Architecture confirms physical service/region choices and the PostgreSQL governance alternative in D-01. Define which store is authoritative for each data class.",
+      "requirement": "Baseline deployment proposal: Entra authentication; Azure-hosted portal/API; managed-identity collection workers; Dataverse governance adapter; an approved observation/financial read store; encrypted artifact/archive storage; secrets service; monitoring. Architecture confirms physical service/region choices and Dataverse solution/ALM qualification in D-01. Define which store is authoritative for each data class.",
       "relatedScenarioIds": [
         "AS-049",
         "AS-052",
