@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DataverseClient, DataverseStore } from '../server/dataverse.ts';
 import { appendEvent } from '../server/domain.ts';
-import { seed } from '../server/seed.ts';
+import type { State } from '../shared/model.ts';
 import { tables } from '../dataverse/schema.ts';
 const credential = { getToken: async () => ({ token: 'mock-token-for-test-only' }) };
 const org = 'https://example.crm4.dynamics.com';
@@ -108,7 +108,30 @@ test('staged Dataverse rows cannot publish when workspace CAS fails', async () =
     return new Response(null, { status: 204 });
   });
   const store = new DataverseStore(client, '00000000-0000-4000-8000-000000000001');
-  const s = await seed();
+  const s: State = {
+    revision: 0,
+    schemaRevision: 1,
+    fields: [],
+    profiles: [],
+    audit: [],
+    records: [
+      {
+        id: '00000000-0000-4000-8000-000000000002',
+        aiId: 'AI-TEST',
+        name: 'Transaction test',
+        purpose: 'Verify rollback of a failed publication',
+        businessArea: 'Testing',
+        recordType: 'AI_SYSTEM',
+        phase: 'DEFINE',
+        businessOwner: { label: 'Test', objectId: null, resolution: 'UNRESOLVED' },
+        productOwner: { label: '', objectId: null, resolution: 'UNRESOLVED' },
+        technicalOwner: { label: '', objectId: null, resolution: 'UNRESOLVED' },
+        customValues: {},
+        revision: 1,
+        updatedAt: '2026-11-28T00:00:00Z',
+      },
+    ],
+  };
   await assert.rejects(
     () =>
       store.commit(

@@ -273,7 +273,7 @@
       "id": "DAT-007",
       "section": "3 Information ownership and consistency",
       "line": 85,
-      "requirement": "Governance and observation storage adapters must implement the same logical contracts. Dataverse remains the selected governance authority; local demonstration storage is labelled and cannot substitute for it. Native provider IDs and immutable application IDs are preserved during migration between qualified adapters.",
+      "requirement": "Governance and observation storage adapters must implement the same logical contracts. Dataverse remains the selected governance authority; no alternate local application store or sample-data fallback is retained. Native provider IDs and immutable application IDs are preserved during migration between qualified adapters.",
       "relatedScenarioIds": [
         "AS-008",
         "AS-009",

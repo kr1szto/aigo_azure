@@ -1,44 +1,35 @@
-# Dataverse development connection
+# Dataverse development preparation
 
-Dataverse has been selected. No environment is currently available, so no real tenant calls or provisioning have been performed.
+Dataverse is the selected governance authority. No development environment is available yet, and no real tenant provisioning or validation has been performed. There is no local demonstration application or fallback store.
 
-## What can be reviewed now
+## Prerequisites
 
-Run the local application in demonstration mode. Portfolio/detail maintenance, typed columns, CSV mapping/preview/commit and audit history use fictional data persisted under `.local/`. The Dataverse adapter is a separate path and has transport tests. It never silently falls back to demo data.
+1. Provision an approved Dataverse development environment with the required capacity/licensing, residency and operational ownership.
+2. Create an unmanaged solution, for example `aigocore`, using publisher prefix `aigo`.
+3. Configure a separate approved deployment/customization identity for schema provisioning. Keep secrets outside Git and chat.
+4. Prepare the application identity and least-privilege Dataverse roles. Runtime access should be read/write on the workspace pointer and create/read on immutable record versions, publications and audit events. Normal portal users must not receive unrestricted direct writes. Final production roles require qualification.
+5. Establish Entra application authentication, scoped record/field authorization, approved networking, auditing, retention and Power Platform ALM as part of the production implementation. The deleted demo's authentication/role implementation is not retained.
 
-## Development environment prerequisites
+## Schema plan
 
-1. Have the organization provision an approved Dataverse development environment with the required licence/capacity and residency. Record its organization URL, environment/tenant IDs and operational owner.
-2. Create an unmanaged solution, for example `aigocore`, using publisher prefix `aigo`. The schema script requires this existing publisher/solution; it does not create a tenant, acquire licences or change tenant policies.
-3. Register the portal/browser public client in Entra with the exact portal redirect URI and authorization-code/PKCE flow. Register the Core API audience and delegated scope `access_as_user`. The foundation verifies v2 access tokens for the selected tenant, audience and authorized browser client.
-4. Define API application roles `Aigo.Reader`, `Aigo.RegistryEditor`, `Aigo.SchemaAdmin` and assign them through approved groups. Reader grants portfolio reads; editor adds maintenance/import; schema admin adds column configuration. These are explicit portfolio-wide foundation roles, not the complete scoped ownership/reviewer model. Platform administration does not automatically confer these roles.
-5. Create the Dataverse application user for the approved runtime managed identity/service principal. Give it only read/write on the workspace head and create/read on record versions, publications and audit events. No runtime update/delete on immutable tables; no solution-customization privilege. Ensure environment-level Dataverse auditing/retention is configured. Ordinary portal users should not receive direct writes to these organization-owned tables.
-6. Use a separate approved deployment/customization identity to provision schema. Configure Azure Identity through the supported managed-identity/development credential source; never paste tokens/secrets into chat or commit them. Review credential-chain behavior for the deployment environment before production.
-
-## Schema plan and optional application
+After installing the repository's development dependencies:
 
 ```sh
 npm run dataverse:plan
 ```
 
-This is a dry run: it prints four table definitions and workspace initialization without network calls. The first publication adapter uses `aigo_workspace`, `aigo_recordversion`, `aigo_publication`, and `aigo_auditevent`. The complete target contains additional logical governance/observation/financial entities, which are not provisioned by this foundation.
+This prints a preliminary four-table plan and performs no network requests. `aigo_workspace`, `aigo_recordversion`, `aigo_publication`, and `aigo_auditevent` support the initial publication protocol. They are not the complete production data model or an approved managed-solution release.
 
-Only after reviewing the plan in the approved development environment, configure `DATAVERSE_URL`, `DATAVERSE_SOLUTION`, `AIGO_WORKSPACE_ID` and the deployment identity locally. Then run:
+The retained adapter requires an initialized, approved registry publication. It raises an initialization error for a workspace without one; it never supplies sample records or field definitions. Creating that first publication and the complete schema migration process remain implementation work.
+
+## Explicit schema application
+
+Review the plan first. In the approved development environment only, configure `DATAVERSE_URL`, `DATAVERSE_SOLUTION`, `AIGO_WORKSPACE_ID` and an approved Azure Identity credential source. The separately invoked command is:
 
 ```sh
 node --env-file-if-exists=.env --import tsx scripts/dataverse-schema.ts --apply
 ```
 
-Existing tables and workspace data are retained. Existing column definitions are not automatically upgraded or certified; inspect them and reconcile differences before use. Export the resulting solution into the approved Power Platform ALM process. This script is bootstrap tooling, not a complete managed-solution release pipeline.
+Existing tables and workspace data are retained; existing definitions are not automatically upgraded or certified. Inspect metadata, roles and solution ownership before use. The command has not been run against any real tenant.
 
-## Connection configuration
-
-Copy `.env.example` into an ignored `.env`. Set `AIGO_MODE=dataverse`, the organization URL, workspace ID, `APP_ORIGIN` (approved HTTPS portal origin), tenant, API audience/scope and browser client ID. The runtime uses Azure Identity for a Dataverse resource token and Entra bearer verification for human API requests. No Dataverse token reaches the browser.
-
-The current URL policy supports commercial `*.crm[number].dynamics.com` organization hosts. Government/other clouds require explicit endpoint/authority qualification. Private connectivity may resolve the approved organization hostname through the organization's network; it is not an arbitrary endpoint bypass.
-
-## Qualification still required
-
-Verify table metadata, native concurrency/changeset rollback, application privileges, owner resolution, browser login, expired/wrong-audience tokens, source outage behavior, orphan staged-data cleanup and schema/export migration. Demonstrate restore and audit integrity. Measure full-scale query and import performance against the selected estate.
-
-Live CSV commit is deliberately unavailable until durable jobs/replay records and worker recovery exist; local demo imports use in-process jobs. Live retirement is unavailable until technical disposition/governance checks exist. These limitations are reported as errors instead of accepting unsafe live operations. All 61 full-product acceptance scenarios remain pending against a complete implementation.
+The endpoint policy currently supports commercial `*.crm[number].dynamics.com` organization hosts. Other clouds, private networking, actual token acquisition, concurrency/rollback, payload/scale limits, recovery and retention require live qualification. Transport unit tests use injected test responses and cannot establish these guarantees.

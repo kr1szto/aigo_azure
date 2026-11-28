@@ -31,7 +31,7 @@ Start with [FUNCTIONAL_SPEC.md](FUNCTIONAL_SPEC.md). It contains 286 numbered re
 - Dataverse is the selected authoritative governance store, confirmed by the product owner on 28 November 2026. A custom portal supports the requested grid/import behavior. The PostgreSQL alternative is closed.
 - VerifyWise is a selective reuse candidate. Section 27 defines keep/adapt/replace criteria and licence review; the full upstream service estate is not an automatic target dependency.
 
-The earlier Core proposal's reduced operational scope and PostgreSQL-only assumption are superseded where they conflict with this package. Existing implementation documentation continues to describe the inherited application, not this target.
+The earlier Core proposal's reduced operational scope and PostgreSQL-only assumption are superseded where they conflict with this package. The local demonstration application and its documentation have been removed.
 
 ## Use as a developer handoff
 

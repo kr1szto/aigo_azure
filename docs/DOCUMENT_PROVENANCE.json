@@ -158,32 +158,11 @@
       "destinationSha256": "794059c9f6d8970d6fb20457a81887f8be3ed378bf2575eaae3f4d5599a47df2"
     },
     {
-      "destination": "docs/visualizations/aigo-core-concept.html",
-      "source": "visualizations/aigo-core-concept.html",
-      "sourceSha256": "03de325722ddf5553e4adaca769f868e19970191aa96958bbe8176265f783015",
-      "role": "Earlier interactive design reference; not implemented software or current scope authority",
-      "destinationSha256": "03de325722ddf5553e4adaca769f868e19970191aa96958bbe8176265f783015"
-    },
-    {
       "destination": "docs/history/verifywise-reference/AIGO_CORE_PROPOSAL.md",
       "source": "aigo_verify/docs/aigo/AIGO_CORE_PROPOSAL.md",
       "sourceSha256": "0cb30c6da1821017e54446d60e6500a134895632b29889db6a165c10df7a7de0",
       "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
       "destinationSha256": "0cb30c6da1821017e54446d60e6500a134895632b29889db6a165c10df7a7de0"
-    },
-    {
-      "destination": "docs/history/verifywise-reference/README.md",
-      "source": "aigo_verify/docs/aigo/README.md",
-      "sourceSha256": "1b268b155dffcc5e01475e1dd89fcf9f07e3fb409b46c599d4026cdcc4b17e29",
-      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
-      "destinationSha256": "1b268b155dffcc5e01475e1dd89fcf9f07e3fb409b46c599d4026cdcc4b17e29"
-    },
-    {
-      "destination": "docs/history/verifywise-reference/VERIFICATION.md",
-      "source": "aigo_verify/docs/aigo/VERIFICATION.md",
-      "sourceSha256": "70d7f953c488f3913e265c09b46aec38fa5e5b57d1b836f79069b51d6e926804",
-      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
-      "destinationSha256": "70d7f953c488f3913e265c09b46aec38fa5e5b57d1b836f79069b51d6e926804"
     },
     {
       "destination": "docs/history/verifywise-reference/target-AIGO_FUNCTIONAL_SPEC.md",
@@ -285,56 +264,23 @@
       "sourceSha256": "a3cff1cfd8281c92ca217fd2e2d59a26fede49e6bbdfa898dd65df4840c92579",
       "role": "Earlier standalone handoff; superseded by core-spec",
       "destinationSha256": "a3cff1cfd8281c92ca217fd2e2d59a26fede49e6bbdfa898dd65df4840c92579"
-    },
-    {
-      "destination": "docs/history/aigo-workspace/README.md",
-      "source": "aigo-workspace/README.md",
-      "sourceSha256": "97ed9fe1de79e9274b94a1542c3fafa6c8d8b88de9e4639c0612c390769d07a8",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "97ed9fe1de79e9274b94a1542c3fafa6c8d8b88de9e4639c0612c390769d07a8"
-    },
-    {
-      "destination": "docs/history/aigo-workspace/SPEC.md",
-      "source": "aigo-workspace/SPEC.md",
-      "sourceSha256": "9776651e8e4b52fbc8e25706232428e7f0731884acc53ed961f18344a01c3ebd",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "9776651e8e4b52fbc8e25706232428e7f0731884acc53ed961f18344a01c3ebd"
-    },
-    {
-      "destination": "docs/history/aigo-workspace/SETUP.md",
-      "source": "aigo-workspace/SETUP.md",
-      "sourceSha256": "b5f659d256296c24152b3d588c595c5b6d3c205671f5ae616ba0ea2688027240",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "b5f659d256296c24152b3d588c595c5b6d3c205671f5ae616ba0ea2688027240"
-    },
-    {
-      "destination": "docs/history/aigo-workspace/MCP.md",
-      "source": "aigo-workspace/MCP.md",
-      "sourceSha256": "fb7607a51003a0e9b356e5b6afc7a260ab1af0be274ecb15ce85a69dcdd5c1d0",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "fb7607a51003a0e9b356e5b6afc7a260ab1af0be274ecb15ce85a69dcdd5c1d0"
-    },
-    {
-      "destination": "docs/history/aigo-workspace/VALIDATION.md",
-      "source": "aigo-workspace/VALIDATION.md",
-      "sourceSha256": "56d7408a96220029a64a7d0f5ae6b7aac1eace3b55c0490aa74c5ad11fc8e144",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "56d7408a96220029a64a7d0f5ae6b7aac1eace3b55c0490aa74c5ad11fc8e144"
-    },
-    {
-      "destination": "docs/history/aigo-dashboard/README.md",
-      "source": "aigo-dashboard/README.md",
-      "sourceSha256": "cdd5556c13a5c9dd729f6b696c095bebf000ee048e3580aec9ca36b9be83d121",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "cdd5556c13a5c9dd729f6b696c095bebf000ee048e3580aec9ca36b9be83d121"
-    },
-    {
-      "destination": "docs/history/aigo-dashboard/SPEC.md",
-      "source": "aigo-dashboard/SPEC.md",
-      "sourceSha256": "0f14d2b852dac9df7585193d2ba85ed82c737ec671a3e9a87394e3c1d6aabc7d",
-      "role": "Historical prototype documentation; referenced application code is not included",
-      "destinationSha256": "0f14d2b852dac9df7585193d2ba85ed82c737ec671a3e9a87394e3c1d6aabc7d"
     }
   ],
-  "checksumScope": "Initial document migration at commit 3cb23e7; these checksums do not track subsequent project edits."
+  "checksumScope": "Initial document migration at commit 3cb23e7; these checksums do not track subsequent project edits.",
+  "removedLocalDemoDocuments": {
+    "date": "2026-11-28",
+    "reason": "Product owner requested removal of everything related to the local demo.",
+    "paths": [
+      "docs/visualizations/aigo-core-concept.html",
+      "docs/history/verifywise-reference/README.md",
+      "docs/history/verifywise-reference/VERIFICATION.md",
+      "docs/history/aigo-workspace/README.md",
+      "docs/history/aigo-workspace/SPEC.md",
+      "docs/history/aigo-workspace/SETUP.md",
+      "docs/history/aigo-workspace/MCP.md",
+      "docs/history/aigo-workspace/VALIDATION.md",
+      "docs/history/aigo-dashboard/README.md",
+      "docs/history/aigo-dashboard/SPEC.md"
+    ]
+  }
 }

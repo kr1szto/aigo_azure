@@ -10,5 +10,5 @@
     "types": ["node"]
   },
   "include": ["server", "shared"],
-  "exclude": ["client", "tests", "scripts"]
+  "exclude": ["tests", "scripts"]
 }

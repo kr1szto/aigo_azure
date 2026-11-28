@@ -1,4 +1,4 @@
-name: Registry foundation checks
+name: Dataverse source checks
 on:
   push:
   pull_request:

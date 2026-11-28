@@ -221,9 +221,11 @@ export class DataverseStore implements Store {
     const { head } = await this.head();
     const manifest = await this.manifest(head);
     if (!manifest) {
-      const { seed } = await import('./seed.ts');
-      const state = await seed();
-      return { ...state, records: [], revision: 0, audit: [] };
+      throw new Problem(
+        503,
+        'DATAVERSE_INITIALIZATION_REQUIRED',
+        'Initialize an approved Dataverse registry publication before reading governance data.',
+      );
     }
     if (manifest.revision !== head.aigo_revision)
       throw new Problem(

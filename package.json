@@ -7,33 +7,23 @@
     "node": ">=24.9.0"
   },
   "scripts": {
-    "dev": "node --env-file-if-exists=.env --import tsx server/index.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
-    "build": "npm run typecheck && vite build && tsc -p tsconfig.server.json",
-    "start": "node --env-file-if-exists=.env dist-server/server/index.js --production",
+    "build": "tsc -p tsconfig.server.json",
     "dataverse:plan": "node --env-file-if-exists=.env --import tsx scripts/dataverse-schema.ts",
     "check:spec": "python3 docs/aigo/core-spec/validate_spec.py",
-    "format": "prettier --write \"client/**/*.{ts,tsx,css,html}\" \"server/**/*.ts\" \"shared/**/*.ts\" \"tests/**/*.ts\" \"scripts/**/*.ts\" \"dataverse/**/*.ts\" \"*.json\" vite.config.ts",
-    "format:check": "prettier --check \"client/**/*.{ts,tsx,css,html}\" \"server/**/*.ts\" \"shared/**/*.ts\" \"tests/**/*.ts\" \"scripts/**/*.ts\" \"dataverse/**/*.ts\" \"*.json\" vite.config.ts"
+    "format": "prettier --write \"server/**/*.ts\" \"shared/**/*.ts\" \"tests/**/*.ts\" \"scripts/**/*.ts\" \"dataverse/**/*.ts\" \"*.json\"",
+    "format:check": "prettier --check \"server/**/*.ts\" \"shared/**/*.ts\" \"tests/**/*.ts\" \"scripts/**/*.ts\" \"dataverse/**/*.ts\" \"*.json\""
   },
   "dependencies": {
     "@azure/identity": "4.14.1",
-    "@azure/msal-browser": "5.30.0",
-    "csv-parse": "7.0.3",
-    "express": "5.3.0",
-    "jose": "6.2.18",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "csv-parse": "7.0.3"
   },
   "devDependencies": {
-    "@types/express": "^5.0.0",
     "@types/node": "^24.0.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
     "prettier": "3.10.1",
     "tsx": "4.23.15",
-    "typescript": "7.0.2",
-    "vite": "8.4.0"
-  }
+    "typescript": "7.0.2"
+  },
+  "description": "Production implementation work for AIGO on Microsoft Dataverse; no runnable application is currently provided."
 }
