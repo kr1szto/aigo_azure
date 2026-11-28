@@ -1,0 +1,339 @@
+{
+  "date": "2026-11-28",
+  "projectRepository": "https://github.com/kr1szto/aigo_azure",
+  "referenceRepository": "https://github.com/kr1szto/aigo_verify",
+  "referenceCommit": "0d67b3b663a1e6fd5c93a7896eba6a15af061b2c",
+  "notes": [
+    "Source paths are relative to the existing local AIGO Tool project folder.",
+    "Current specification contains repository-location clarifications; source/destination checksums identify any changes.",
+    "Generated indices and validation results may be regenerated after copying.",
+    "Duplicate files with numbered suffixes, application code, ZIP installation packages, credentials and runtime state were excluded."
+  ],
+  "documents": [
+    {
+      "destination": "docs/aigo/core-spec/API_OPERATIONS.md",
+      "source": "aigo_verify/docs/aigo/core-spec/API_OPERATIONS.md",
+      "sourceSha256": "67d462c45e9d3892d30cb2544825ef47ce09e0f543f5a746cd522546a57e0518",
+      "role": "Current complete target specification",
+      "destinationSha256": "67d462c45e9d3892d30cb2544825ef47ce09e0f543f5a746cd522546a57e0518"
+    },
+    {
+      "destination": "docs/aigo/core-spec/FUNCTIONAL_SPEC.md",
+      "source": "aigo_verify/docs/aigo/core-spec/FUNCTIONAL_SPEC.md",
+      "sourceSha256": "6cb6b8ed96b2b884c3773920689b10e1a9bd7f057aa3f9a66182ed31326d3963",
+      "role": "Current complete target specification",
+      "destinationSha256": "96c38f9af83e7eb129d443fa5e148127f85f9228226adbf23d93e5844f949d9c"
+    },
+    {
+      "destination": "docs/aigo/core-spec/README.md",
+      "source": "aigo_verify/docs/aigo/core-spec/README.md",
+      "sourceSha256": "d4d5896be5a585a74472ce7e718c28fb6e7ce861dc0ed379b9569a2bc27ea5d0",
+      "role": "Current complete target specification",
+      "destinationSha256": "f121619457255558e2ca7be487a5facf0240570a040809e75cc0f93d24b02180"
+    },
+    {
+      "destination": "docs/aigo/core-spec/VALIDATION.md",
+      "source": "aigo_verify/docs/aigo/core-spec/VALIDATION.md",
+      "sourceSha256": "c7380921ddcf52a77e33847da480c0325794193ede1d25baf7c113364c5eaa06",
+      "role": "Current complete target specification",
+      "destinationSha256": "c7380921ddcf52a77e33847da480c0325794193ede1d25baf7c113364c5eaa06"
+    },
+    {
+      "destination": "docs/aigo/core-spec/acceptance.feature",
+      "source": "aigo_verify/docs/aigo/core-spec/acceptance.feature",
+      "sourceSha256": "0d91d45f6bb1b4a637feedb95c8262f5082dc612b58d2431000ac7205c7ca852",
+      "role": "Current complete target specification",
+      "destinationSha256": "0d91d45f6bb1b4a637feedb95c8262f5082dc612b58d2431000ac7205c7ca852"
+    },
+    {
+      "destination": "docs/aigo/core-spec/build_contracts.py",
+      "source": "aigo_verify/docs/aigo/core-spec/build_contracts.py",
+      "sourceSha256": "89ca0514976d433c617a172a051a786663890440b3c3cada375d8be7572a3334",
+      "role": "Current complete target specification",
+      "destinationSha256": "89ca0514976d433c617a172a051a786663890440b3c3cada375d8be7572a3334"
+    },
+    {
+      "destination": "docs/aigo/core-spec/build_handoff.py",
+      "source": "aigo_verify/docs/aigo/core-spec/build_handoff.py",
+      "sourceSha256": "36c0dcfc9c644dc8706e0568d4115544706d4816219e11bf5ee1029e48a3a070",
+      "role": "Current complete target specification",
+      "destinationSha256": "36c0dcfc9c644dc8706e0568d4115544706d4816219e11bf5ee1029e48a3a070"
+    },
+    {
+      "destination": "docs/aigo/core-spec/data-dictionary.json",
+      "source": "aigo_verify/docs/aigo/core-spec/data-dictionary.json",
+      "sourceSha256": "af021932cd05b77559ad07dec24f32acc5551796c3c06f38682fc2b9ada0c9a1",
+      "role": "Current complete target specification",
+      "destinationSha256": "af021932cd05b77559ad07dec24f32acc5551796c3c06f38682fc2b9ada0c9a1"
+    },
+    {
+      "destination": "docs/aigo/core-spec/fixtures/column-mapping.json",
+      "source": "aigo_verify/docs/aigo/core-spec/fixtures/column-mapping.json",
+      "sourceSha256": "48407d921fb542fa0eac0390efabf41bf0b116b73b4c82039c7db26b3d05d29c",
+      "role": "Current complete target specification",
+      "destinationSha256": "48407d921fb542fa0eac0390efabf41bf0b116b73b4c82039c7db26b3d05d29c"
+    },
+    {
+      "destination": "docs/aigo/core-spec/fixtures/detail-view.json",
+      "source": "aigo_verify/docs/aigo/core-spec/fixtures/detail-view.json",
+      "sourceSha256": "8faeed2e3c9412fe83c599111a6ca48f1338dc0771c440dc15c3af9fc5428fd7",
+      "role": "Current complete target specification",
+      "destinationSha256": "8faeed2e3c9412fe83c599111a6ca48f1338dc0771c440dc15c3af9fc5428fd7"
+    },
+    {
+      "destination": "docs/aigo/core-spec/fixtures/finance.json",
+      "source": "aigo_verify/docs/aigo/core-spec/fixtures/finance.json",
+      "sourceSha256": "3823765dd70f0b2c61e03c88bcc431a257ac227aa877fceb863375dc557fd6d3",
+      "role": "Current complete target specification",
+      "destinationSha256": "3823765dd70f0b2c61e03c88bcc431a257ac227aa877fceb863375dc557fd6d3"
+    },
+    {
+      "destination": "docs/aigo/core-spec/fixtures/forecast.json",
+      "source": "aigo_verify/docs/aigo/core-spec/fixtures/forecast.json",
+      "sourceSha256": "39ede5d6aed9110797ea354de7d136781326f7759c73905394061c5b8cea0a38",
+      "role": "Current complete target specification",
+      "destinationSha256": "39ede5d6aed9110797ea354de7d136781326f7759c73905394061c5b8cea0a38"
+    },
+    {
+      "destination": "docs/aigo/core-spec/fixtures/initial-registry.csv",
+      "source": "aigo_verify/docs/aigo/core-spec/fixtures/initial-registry.csv",
+      "sourceSha256": "5484ed35ed567310a311d0fa888b3fcf0901e4640d4036992d1860562a1802a2",
+      "role": "Current complete target specification",
+      "destinationSha256": "5484ed35ed567310a311d0fa888b3fcf0901e4640d4036992d1860562a1802a2"
+    },
+    {
+      "destination": "docs/aigo/core-spec/fixtures/registry.json",
+      "source": "aigo_verify/docs/aigo/core-spec/fixtures/registry.json",
+      "sourceSha256": "d03ffe65b770190c5d2b6b6041b623e484ff4b1a8b81bf099f9576d38071c239",
+      "role": "Current complete target specification",
+      "destinationSha256": "d03ffe65b770190c5d2b6b6041b623e484ff4b1a8b81bf099f9576d38071c239"
+    },
+    {
+      "destination": "docs/aigo/core-spec/mcp-tools.json",
+      "source": "aigo_verify/docs/aigo/core-spec/mcp-tools.json",
+      "sourceSha256": "70cebb71e2aaf31e1898417149dc02a5dc82be449264162d573a98de21b3b953",
+      "role": "Current complete target specification",
+      "destinationSha256": "70cebb71e2aaf31e1898417149dc02a5dc82be449264162d573a98de21b3b953"
+    },
+    {
+      "destination": "docs/aigo/core-spec/openapi.json",
+      "source": "aigo_verify/docs/aigo/core-spec/openapi.json",
+      "sourceSha256": "788e234f73c12ad46d9f6bfac3ec7fe5d55fd3de7f5afcc2897dc306794cb777",
+      "role": "Current complete target specification",
+      "destinationSha256": "788e234f73c12ad46d9f6bfac3ec7fe5d55fd3de7f5afcc2897dc306794cb777"
+    },
+    {
+      "destination": "docs/aigo/core-spec/requirements-index.json",
+      "source": "aigo_verify/docs/aigo/core-spec/requirements-index.json",
+      "sourceSha256": "1f0ca4c4347d8765702b67c56faaae1289c2a63334a0cb6eaca679479dad6819",
+      "role": "Current complete target specification",
+      "destinationSha256": "1f0ca4c4347d8765702b67c56faaae1289c2a63334a0cb6eaca679479dad6819"
+    },
+    {
+      "destination": "docs/aigo/core-spec/rfp-traceability.csv",
+      "source": "aigo_verify/docs/aigo/core-spec/rfp-traceability.csv",
+      "sourceSha256": "02c21432579065bf8b56a7610dd5d23b24683bb0c77ec55aa8cd6b3393bcdbea",
+      "role": "Current complete target specification",
+      "destinationSha256": "02c21432579065bf8b56a7610dd5d23b24683bb0c77ec55aa8cd6b3393bcdbea"
+    },
+    {
+      "destination": "docs/aigo/core-spec/validate_spec.py",
+      "source": "aigo_verify/docs/aigo/core-spec/validate_spec.py",
+      "sourceSha256": "5db08cc8ea0e997e9d8741fe65b492c1cb90cba63b05c5df9cce35ac7af4ca2a",
+      "role": "Current complete target specification",
+      "destinationSha256": "5db08cc8ea0e997e9d8741fe65b492c1cb90cba63b05c5df9cce35ac7af4ca2a"
+    },
+    {
+      "destination": "docs/aigo/core-spec/validation-results.json",
+      "source": "aigo_verify/docs/aigo/core-spec/validation-results.json",
+      "sourceSha256": "baeed9b117c80653b4a21d957da51d6612ab2104f40797f9f17cbba2c788f771",
+      "role": "Current complete target specification",
+      "destinationSha256": "baeed9b117c80653b4a21d957da51d6612ab2104f40797f9f17cbba2c788f771"
+    },
+    {
+      "destination": "docs/source/Navrh_zadania_Azure_native_AI_Governance_Platform.docx",
+      "source": "Navrh_zadania_Azure_native_AI_Governance_Platform.docx",
+      "sourceSha256": "794059c9f6d8970d6fb20457a81887f8be3ed378bf2575eaae3f4d5599a47df2",
+      "role": "Original user-supplied RFP; unchanged",
+      "destinationSha256": "794059c9f6d8970d6fb20457a81887f8be3ed378bf2575eaae3f4d5599a47df2"
+    },
+    {
+      "destination": "docs/visualizations/aigo-core-concept.html",
+      "source": "visualizations/aigo-core-concept.html",
+      "sourceSha256": "03de325722ddf5553e4adaca769f868e19970191aa96958bbe8176265f783015",
+      "role": "Earlier interactive design reference; not implemented software or current scope authority",
+      "destinationSha256": "03de325722ddf5553e4adaca769f868e19970191aa96958bbe8176265f783015"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/AIGO_CORE_PROPOSAL.md",
+      "source": "aigo_verify/docs/aigo/AIGO_CORE_PROPOSAL.md",
+      "sourceSha256": "0cb30c6da1821017e54446d60e6500a134895632b29889db6a165c10df7a7de0",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "0cb30c6da1821017e54446d60e6500a134895632b29889db6a165c10df7a7de0"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/README.md",
+      "source": "aigo_verify/docs/aigo/README.md",
+      "sourceSha256": "1b268b155dffcc5e01475e1dd89fcf9f07e3fb409b46c599d4026cdcc4b17e29",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "1b268b155dffcc5e01475e1dd89fcf9f07e3fb409b46c599d4026cdcc4b17e29"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/VERIFICATION.md",
+      "source": "aigo_verify/docs/aigo/VERIFICATION.md",
+      "sourceSha256": "70d7f953c488f3913e265c09b46aec38fa5e5b57d1b836f79069b51d6e926804",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "70d7f953c488f3913e265c09b46aec38fa5e5b57d1b836f79069b51d6e926804"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/target-AIGO_FUNCTIONAL_SPEC.md",
+      "source": "aigo_verify/docs/aigo/target-AIGO_FUNCTIONAL_SPEC.md",
+      "sourceSha256": "1bf3fdaff59688c8747ca14ee69e083dee7995d1c813c3ae966d538807aa726e",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "1bf3fdaff59688c8747ca14ee69e083dee7995d1c813c3ae966d538807aa726e"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/target-acceptance-tests.feature",
+      "source": "aigo_verify/docs/aigo/target-acceptance-tests.feature",
+      "sourceSha256": "9891a04ca291310275193bac43284a73a0cdf9116e1e40a61a8755466f134c52",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "9891a04ca291310275193bac43284a73a0cdf9116e1e40a61a8755466f134c52"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/target-openapi.json",
+      "source": "aigo_verify/docs/aigo/target-openapi.json",
+      "sourceSha256": "89b5e0a3c3caaae076b5ea421f53560475131d8466e800a9f71cc468312bcb6e",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "89b5e0a3c3caaae076b5ea421f53560475131d8466e800a9f71cc468312bcb6e"
+    },
+    {
+      "destination": "docs/history/verifywise-reference/target-mcp-tools.json",
+      "source": "aigo_verify/docs/aigo/target-mcp-tools.json",
+      "sourceSha256": "6748456ea8de96b16a37b9ecba8ab8204604ccad3a81be70b61688f912329f77",
+      "role": "Historical VerifyWise-fork documentation; superseded by core-spec",
+      "destinationSha256": "6748456ea8de96b16a37b9ecba8ab8204604ccad3a81be70b61688f912329f77"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/AIGO_FUNCTIONAL_SPEC.md",
+      "source": "aigo-functional-spec/AIGO_FUNCTIONAL_SPEC.md",
+      "sourceSha256": "f7f773b8c19c32c90e9d0dd95f1c4184829fa9cc38e65f445be83fb5461a359c",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "1bf3fdaff59688c8747ca14ee69e083dee7995d1c813c3ae966d538807aa726e",
+      "normalization": "LF line endings; trailing whitespace and extra EOF blank lines removed."
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/README.md",
+      "source": "aigo-functional-spec/README.md",
+      "sourceSha256": "5f03965350fbb0e1f22f815c6fdc9506c611483782b87669a43c5a5d9b08cd9a",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "5f03965350fbb0e1f22f815c6fdc9506c611483782b87669a43c5a5d9b08cd9a"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/VALIDATION.md",
+      "source": "aigo-functional-spec/VALIDATION.md",
+      "sourceSha256": "cbf46b04d52aa21c883f51c6489ca31ad39b6e8183c0abf5672708be48516c81",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "cbf46b04d52aa21c883f51c6489ca31ad39b6e8183c0abf5672708be48516c81"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/acceptance-fixtures.json",
+      "source": "aigo-functional-spec/acceptance-fixtures.json",
+      "sourceSha256": "c0a629814c71b22dfeadcbb643f08dbf42282a5fbe020a4fb5bb6e4b4046ce70",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "c0a629814c71b22dfeadcbb643f08dbf42282a5fbe020a4fb5bb6e4b4046ce70"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/acceptance-tests.feature",
+      "source": "aigo-functional-spec/acceptance-tests.feature",
+      "sourceSha256": "0a75e1643f46bf66b3e5e0c1c05e7abe1299eb9e5e037e672b377967bddba24e",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "9891a04ca291310275193bac43284a73a0cdf9116e1e40a61a8755466f134c52",
+      "normalization": "LF line endings; trailing whitespace and extra EOF blank lines removed."
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/mcp-tools.json",
+      "source": "aigo-functional-spec/mcp-tools.json",
+      "sourceSha256": "6748456ea8de96b16a37b9ecba8ab8204604ccad3a81be70b61688f912329f77",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "6748456ea8de96b16a37b9ecba8ab8204604ccad3a81be70b61688f912329f77"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/openapi.json",
+      "source": "aigo-functional-spec/openapi.json",
+      "sourceSha256": "89b5e0a3c3caaae076b5ea421f53560475131d8466e800a9f71cc468312bcb6e",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "89b5e0a3c3caaae076b5ea421f53560475131d8466e800a9f71cc468312bcb6e"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/sample-import-profile.json",
+      "source": "aigo-functional-spec/sample-import-profile.json",
+      "sourceSha256": "7e64a5d1bea7791c83eecae1dfc3806167960a24a96b290427f7a07654472cf9",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "7e64a5d1bea7791c83eecae1dfc3806167960a24a96b290427f7a07654472cf9"
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/sample-sharepoint-registry.csv",
+      "source": "aigo-functional-spec/sample-sharepoint-registry.csv",
+      "sourceSha256": "f7aca89ecd5ffd50c80f8728a8f4ab27fddca1f703244ae0136d35b9d9381b0d",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "fc3e3cc1f3e8c53823632a1ce52b58fbdff36df1fe7e41e21dea21ecd095cac9",
+      "normalization": "LF line endings; trailing whitespace and extra EOF blank lines removed."
+    },
+    {
+      "destination": "docs/history/initial-functional-spec/validate_handoff.py",
+      "source": "aigo-functional-spec/validate_handoff.py",
+      "sourceSha256": "a3cff1cfd8281c92ca217fd2e2d59a26fede49e6bbdfa898dd65df4840c92579",
+      "role": "Earlier standalone handoff; superseded by core-spec",
+      "destinationSha256": "a3cff1cfd8281c92ca217fd2e2d59a26fede49e6bbdfa898dd65df4840c92579"
+    },
+    {
+      "destination": "docs/history/aigo-workspace/README.md",
+      "source": "aigo-workspace/README.md",
+      "sourceSha256": "97ed9fe1de79e9274b94a1542c3fafa6c8d8b88de9e4639c0612c390769d07a8",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "97ed9fe1de79e9274b94a1542c3fafa6c8d8b88de9e4639c0612c390769d07a8"
+    },
+    {
+      "destination": "docs/history/aigo-workspace/SPEC.md",
+      "source": "aigo-workspace/SPEC.md",
+      "sourceSha256": "9776651e8e4b52fbc8e25706232428e7f0731884acc53ed961f18344a01c3ebd",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "9776651e8e4b52fbc8e25706232428e7f0731884acc53ed961f18344a01c3ebd"
+    },
+    {
+      "destination": "docs/history/aigo-workspace/SETUP.md",
+      "source": "aigo-workspace/SETUP.md",
+      "sourceSha256": "b5f659d256296c24152b3d588c595c5b6d3c205671f5ae616ba0ea2688027240",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "b5f659d256296c24152b3d588c595c5b6d3c205671f5ae616ba0ea2688027240"
+    },
+    {
+      "destination": "docs/history/aigo-workspace/MCP.md",
+      "source": "aigo-workspace/MCP.md",
+      "sourceSha256": "fb7607a51003a0e9b356e5b6afc7a260ab1af0be274ecb15ce85a69dcdd5c1d0",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "fb7607a51003a0e9b356e5b6afc7a260ab1af0be274ecb15ce85a69dcdd5c1d0"
+    },
+    {
+      "destination": "docs/history/aigo-workspace/VALIDATION.md",
+      "source": "aigo-workspace/VALIDATION.md",
+      "sourceSha256": "56d7408a96220029a64a7d0f5ae6b7aac1eace3b55c0490aa74c5ad11fc8e144",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "56d7408a96220029a64a7d0f5ae6b7aac1eace3b55c0490aa74c5ad11fc8e144"
+    },
+    {
+      "destination": "docs/history/aigo-dashboard/README.md",
+      "source": "aigo-dashboard/README.md",
+      "sourceSha256": "cdd5556c13a5c9dd729f6b696c095bebf000ee048e3580aec9ca36b9be83d121",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "cdd5556c13a5c9dd729f6b696c095bebf000ee048e3580aec9ca36b9be83d121"
+    },
+    {
+      "destination": "docs/history/aigo-dashboard/SPEC.md",
+      "source": "aigo-dashboard/SPEC.md",
+      "sourceSha256": "0f14d2b852dac9df7585193d2ba85ed82c737ec671a3e9a87394e3c1d6aabc7d",
+      "role": "Historical prototype documentation; referenced application code is not included",
+      "destinationSha256": "0f14d2b852dac9df7585193d2ba85ed82c737ec671a3e9a87394e3c1d6aabc7d"
+    }
+  ]
+}

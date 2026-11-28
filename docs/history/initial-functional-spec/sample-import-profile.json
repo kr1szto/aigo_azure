@@ -1,0 +1,44 @@
+{
+  "name": "Fictional SharePoint sample mapping",
+  "columnMapping": {
+    "aiId": "AI ID",
+    "name": "Title",
+    "recordType": "Record type",
+    "businessArea": "Business area",
+    "lifecycle": "Lifecycle status",
+    "businessOwner": "Business owner",
+    "governance.classification": "AI Act risk evaluation",
+    "governance.internalRisk": "Internal risk"
+  },
+  "valueMappings": {
+    "recordType": {
+      "AI use case": "USE_CASE",
+      "Approved AI tool": "AI_TOOL"
+    },
+    "lifecycle": {
+      "Idea": "IDEA",
+      "Assessment": "ASSESSMENT",
+      "Pilot": "PILOT",
+      "Live": "LIVE",
+      "Paused": "PAUSED",
+      "Retired": "RETIRED"
+    },
+    "governance.classification": {
+      "Pending": "UNASSESSED",
+      "Outside high-risk scope": "OUTSIDE_HIGH_RISK"
+    },
+    "governance.internalRisk": {
+      "Pending": "UNASSESSED",
+      "Unassessed": "UNASSESSED",
+      "Low": "LOW",
+      "Medium": "MEDIUM",
+      "High": "HIGH",
+      "Critical": "CRITICAL"
+    }
+  },
+  "notes": [
+    "Owner display names are unresolved references, not directory identity matches.",
+    "Importing Approved AI tool does not create an approval decision.",
+    "This profile demonstrates column/value mapping; completed classification requires reviewed supporting rationale before later manual decision validation."
+  ]
+}

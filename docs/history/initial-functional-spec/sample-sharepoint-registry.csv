@@ -1,0 +1,6 @@
+AI ID,Title,Record type,Business area,Lifecycle status,Business owner,AI Act risk evaluation,Internal risk
+AI-042,Claims reply assistant,AI use case,Claims,Live,Claims owner (sample),Outside high-risk scope,Medium
+AI-047,Policy search assistant,AI use case,Operations,Live,Operations owner (sample),Outside high-risk scope,Low
+AI-049,Contract clause extraction,AI use case,Legal,Pilot,Legal owner (sample),Pending,Unassessed
+AI-008,Microsoft 365 Copilot,Approved AI tool,Company-wide,Live,Company-wide owner (sample),Outside high-risk scope,Low
+AI-013,ChatGPT Enterprise,Approved AI tool,Company-wide,Live,Company-wide owner (sample),Outside high-risk scope,Low

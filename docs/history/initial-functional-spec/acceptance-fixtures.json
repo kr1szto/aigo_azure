@@ -1,0 +1,311 @@
+{
+  "fixtureOnly": true,
+  "mode": "DEMO",
+  "asOf": "2026-11-27T12:00:00Z",
+  "clockPolicy": "Acceptance tests inject asOf; interactive seeds shift operational evidence times relative to current UTC. Billing periods stay explicit.",
+  "entries": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "workspaceId": "00000000-0000-4000-8000-000000000100",
+      "aiId": "AI-042",
+      "name": "Claims reply assistant",
+      "recordType": "USE_CASE",
+      "purpose": "Fictional editable example for Claims reply assistant.",
+      "businessArea": "Claims",
+      "lifecycle": "LIVE",
+      "businessOwner": {
+        "identityId": null,
+        "displayName": "Claims owner (sample)",
+        "email": null,
+        "resolutionStatus": "UNRESOLVED"
+      },
+      "productOwner": null,
+      "dataScienceOwner": null,
+      "vendor": null,
+      "dataFlags": [
+        "INTERNAL_DOCUMENTS"
+      ],
+      "actionFlags": [
+        "HUMAN_REVIEW"
+      ],
+      "relatedEntryIds": [],
+      "evidenceLinks": [],
+      "governance": {
+        "organizationRole": "DEPLOYER",
+        "classification": "OUTSIDE_HIGH_RISK",
+        "transparency": "UNASSESSED",
+        "internalRisk": "MEDIUM",
+        "approvalStatus": "NOT_REVIEWED",
+        "classificationRationale": "Fictional recorded classification rationale for demonstration only; not an actual legal assessment."
+      },
+      "revision": 1,
+      "createdAt": "2026-11-27T12:00:00Z",
+      "updatedAt": "2026-11-27T12:00:00Z",
+      "createdBy": "demo-seed",
+      "updatedBy": "demo-seed",
+      "retiredAt": null,
+      "retirementReason": null,
+      "qualityFlags": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "workspaceId": "00000000-0000-4000-8000-000000000100",
+      "aiId": "AI-047",
+      "name": "Policy search assistant",
+      "recordType": "USE_CASE",
+      "purpose": "Fictional editable example for Policy search assistant.",
+      "businessArea": "Operations",
+      "lifecycle": "LIVE",
+      "businessOwner": {
+        "identityId": null,
+        "displayName": "Operations owner (sample)",
+        "email": null,
+        "resolutionStatus": "UNRESOLVED"
+      },
+      "productOwner": null,
+      "dataScienceOwner": null,
+      "vendor": null,
+      "dataFlags": [
+        "INTERNAL_DOCUMENTS"
+      ],
+      "actionFlags": [
+        "HUMAN_REVIEW"
+      ],
+      "relatedEntryIds": [],
+      "evidenceLinks": [],
+      "governance": {
+        "organizationRole": "DEPLOYER",
+        "classification": "OUTSIDE_HIGH_RISK",
+        "transparency": "UNASSESSED",
+        "internalRisk": "LOW",
+        "approvalStatus": "NOT_REVIEWED",
+        "classificationRationale": "Fictional recorded classification rationale for demonstration only; not an actual legal assessment."
+      },
+      "revision": 1,
+      "createdAt": "2026-11-27T12:00:00Z",
+      "updatedAt": "2026-11-27T12:00:00Z",
+      "createdBy": "demo-seed",
+      "updatedBy": "demo-seed",
+      "retiredAt": null,
+      "retirementReason": null,
+      "qualityFlags": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "workspaceId": "00000000-0000-4000-8000-000000000100",
+      "aiId": "AI-049",
+      "name": "Contract clause extraction",
+      "recordType": "USE_CASE",
+      "purpose": "Fictional editable example for Contract clause extraction.",
+      "businessArea": "Legal",
+      "lifecycle": "PILOT",
+      "businessOwner": {
+        "identityId": null,
+        "displayName": "Legal owner (sample)",
+        "email": null,
+        "resolutionStatus": "UNRESOLVED"
+      },
+      "productOwner": null,
+      "dataScienceOwner": null,
+      "vendor": null,
+      "dataFlags": [
+        "INTERNAL_DOCUMENTS"
+      ],
+      "actionFlags": [
+        "HUMAN_REVIEW"
+      ],
+      "relatedEntryIds": [],
+      "evidenceLinks": [],
+      "governance": {
+        "organizationRole": "DEPLOYER",
+        "classification": "UNASSESSED",
+        "transparency": "UNASSESSED",
+        "internalRisk": "UNASSESSED",
+        "approvalStatus": "UNDER_REVIEW"
+      },
+      "revision": 1,
+      "createdAt": "2026-11-27T12:00:00Z",
+      "updatedAt": "2026-11-27T12:00:00Z",
+      "createdBy": "demo-seed",
+      "updatedBy": "demo-seed",
+      "retiredAt": null,
+      "retirementReason": null,
+      "qualityFlags": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "workspaceId": "00000000-0000-4000-8000-000000000100",
+      "aiId": "AI-008",
+      "name": "Microsoft 365 Copilot",
+      "recordType": "AI_TOOL",
+      "purpose": "Fictional editable example for Microsoft 365 Copilot.",
+      "businessArea": "Company-wide",
+      "lifecycle": "LIVE",
+      "businessOwner": {
+        "identityId": null,
+        "displayName": "Company-wide owner (sample)",
+        "email": null,
+        "resolutionStatus": "UNRESOLVED"
+      },
+      "productOwner": null,
+      "dataScienceOwner": null,
+      "vendor": null,
+      "dataFlags": [
+        "INTERNAL_DOCUMENTS"
+      ],
+      "actionFlags": [
+        "HUMAN_REVIEW"
+      ],
+      "relatedEntryIds": [],
+      "evidenceLinks": [],
+      "governance": {
+        "organizationRole": "DEPLOYER",
+        "classification": "OUTSIDE_HIGH_RISK",
+        "transparency": "UNASSESSED",
+        "internalRisk": "LOW",
+        "approvalStatus": "NOT_REVIEWED",
+        "classificationRationale": "Fictional recorded classification rationale for demonstration only; not an actual legal assessment."
+      },
+      "revision": 1,
+      "createdAt": "2026-11-27T12:00:00Z",
+      "updatedAt": "2026-11-27T12:00:00Z",
+      "createdBy": "demo-seed",
+      "updatedBy": "demo-seed",
+      "retiredAt": null,
+      "retirementReason": null,
+      "qualityFlags": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "workspaceId": "00000000-0000-4000-8000-000000000100",
+      "aiId": "AI-013",
+      "name": "ChatGPT Enterprise",
+      "recordType": "AI_TOOL",
+      "purpose": "Fictional editable example for ChatGPT Enterprise.",
+      "businessArea": "Company-wide",
+      "lifecycle": "LIVE",
+      "businessOwner": {
+        "identityId": null,
+        "displayName": "Company-wide owner (sample)",
+        "email": null,
+        "resolutionStatus": "UNRESOLVED"
+      },
+      "productOwner": null,
+      "dataScienceOwner": null,
+      "vendor": null,
+      "dataFlags": [
+        "INTERNAL_DOCUMENTS"
+      ],
+      "actionFlags": [
+        "HUMAN_REVIEW"
+      ],
+      "relatedEntryIds": [],
+      "evidenceLinks": [],
+      "governance": {
+        "organizationRole": "DEPLOYER",
+        "classification": "OUTSIDE_HIGH_RISK",
+        "transparency": "UNASSESSED",
+        "internalRisk": "LOW",
+        "approvalStatus": "NOT_REVIEWED",
+        "classificationRationale": "Fictional recorded classification rationale for demonstration only; not an actual legal assessment."
+      },
+      "revision": 1,
+      "createdAt": "2026-11-27T12:00:00Z",
+      "updatedAt": "2026-11-27T12:00:00Z",
+      "createdBy": "demo-seed",
+      "updatedBy": "demo-seed",
+      "retiredAt": null,
+      "retirementReason": null,
+      "qualityFlags": []
+    }
+  ],
+  "costFixture": {
+    "period": "2026-10",
+    "asOfDate": "2026-10-31",
+    "status": "CLOSED",
+    "completeness": "COMPLETE",
+    "costBasis": "ACTUAL",
+    "currency": "EUR",
+    "scope": "fictional-subscription",
+    "rows": [
+      {
+        "sourceChargeKey": "charge-1",
+        "aiId": "AI-042",
+        "amount": "920.000000",
+        "attribution": "DIRECT"
+      },
+      {
+        "sourceChargeKey": "charge-2",
+        "aiId": "AI-042",
+        "amount": "320.000000",
+        "attribution": "SHARED"
+      },
+      {
+        "sourceChargeKey": "charge-3",
+        "aiId": "AI-047",
+        "amount": "640.000000",
+        "attribution": "DIRECT"
+      },
+      {
+        "sourceChargeKey": "charge-4",
+        "aiId": "AI-049",
+        "amount": "280.000000",
+        "attribution": "DIRECT"
+      },
+      {
+        "sourceChargeKey": "charge-5",
+        "aiId": null,
+        "amount": "190.000000",
+        "attribution": "UNMAPPED"
+      }
+    ],
+    "sharedRuleNote": "charge-2 represents a fictional shared service pool assigned 100 percent to AI-042. Multi-entry rounding is covered separately.",
+    "expected": {
+      "total": "2350.000000",
+      "direct": "1840.000000",
+      "shared": "320.000000",
+      "unmapped": "190.000000",
+      "byAiId": {
+        "AI-042": "1240.000000",
+        "AI-047": "640.000000",
+        "AI-049": "280.000000"
+      },
+      "filteredActiveAllocatedTotal": "2160.000000"
+    }
+  },
+  "operationalCases": [
+    {
+      "aiId": "AI-042",
+      "provider": "AZURE_ARM",
+      "lastSuccessAt": "2026-11-25T12:00:00Z",
+      "lastAttemptAt": "2026-11-27T12:00:00Z",
+      "retrievalOutcome": "FAILED",
+      "staleAfterSeconds": 3600,
+      "expectedFreshness": "STALE",
+      "expectedRetainPriorSnapshot": true
+    },
+    {
+      "aiId": "AI-047",
+      "provider": "JIRA",
+      "lastSuccessAt": "2026-11-27T12:00:00Z",
+      "retrievalOutcome": "SUCCEEDED",
+      "staleAfterSeconds": 3600,
+      "expectedFreshness": "FRESH"
+    }
+  ],
+  "mappingConflict": {
+    "existingAiId": "AI-042",
+    "newSourceClaim": "AI-047",
+    "policy": "PROPOSE_ONLY",
+    "expected": "CONFLICT_REQUIRING_REVIEW"
+  },
+  "roundingCase": {
+    "amount": "0.010000",
+    "sharesPercent": {
+      "AI-042": "33.333333",
+      "AI-047": "33.333333",
+      "AI-049": "33.333334"
+    },
+    "expectedTotal": "0.010000"
+  }
+}
